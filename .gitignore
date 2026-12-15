@@ -1,0 +1,10 @@
+# Python environment created by the launchers
+.venv/
+__pycache__/
+*.pyc
+
+# AI results cache (photo paths and descriptions) and generated reports
+.photo_report_cache.json
+*.tmp
+*.xlsx
+*.csv
